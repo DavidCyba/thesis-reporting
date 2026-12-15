@@ -1,0 +1,18 @@
+CPU threads: 8
+Using cpu device
+Ensemble               : 4c8
+Neural Network         : HCRes_VarAdapt
+Mass                   : 2.0
+Operator               : Variable
+Layers                 : Variable
+Path Type              : Variable
+Training Steps         : 7000
+Scheduler              : True
+Evaluation Interval    : 2000
+DW 10 layers, Pathtype 2 : 18.532774183333334 ms 2.7276424021274197 ms 17.475927 ms
+DW 10 layers, Pathtype 2 : 16.489965826666666 ms 2.0985745140125793 ms 16.740061 ms
+DW 10 layers, Pathtype 2 : 17.274338349999997 ms 2.1387755302196214 ms 17.474963000000002 ms
+DW 10 layers, Pathtype 2 : 15.243935916666667 ms 2.847558771750011 ms 13.319483 ms
+DW 10 layers, Pathtype 2 : 18.400645813333334 ms 1.9406092957105316 ms 18.312753999999998 ms
+17.188332018 1.374137738684107 58.17900183408012 applications/s
+end
